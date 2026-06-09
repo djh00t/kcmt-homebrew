@@ -3,7 +3,7 @@ class Kcmt < Formula
   homepage "https://github.com/djh00t/kcmt"
   version "0.3.2"
   url "https://github.com/djh00t/kcmt/archive/refs/tags/v#{version}.tar.gz"
-  sha256 "1fa8338b016e839e3c1f1a02805e186986bba75c0dcb535b06137be0c71d205a"
+  sha256 "547ae41059b55697a67ef21aa4808f2de8c8891d396793540caff3977c1823e2"
   license "MIT"
 
   depends_on "rust" => :build
