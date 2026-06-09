@@ -1,0 +1,21 @@
+name: Formula audit
+
+on:
+  pull_request:
+    paths:
+      - "Formula/kcmt.rb"
+      - "README.md"
+      - ".github/workflows/audit.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Audit formula
+        run: brew audit --new --strict --tap djh00t/kcmt-homebrew kcmt
